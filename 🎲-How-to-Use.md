@@ -1,4 +1,10 @@
-# How to use:
+## 📖 Prerequisites
+
+Main Application for Scanning - You will need to install NMap for the function to work - https://nmap.org/
+
+Results Reviewer Beta Feature - Currently still requires Python to be installed onto the machine while this feature is in beta
+
+## 🎲 How to use:
 
 1. Ensure NMap is installed on the device
 2. Download the latest release from Github - Unzip into a safe location on your computer
