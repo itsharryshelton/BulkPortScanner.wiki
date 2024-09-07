@@ -9,7 +9,7 @@ Results Reviewer Beta Feature - Currently still requires Python to be installed 
 1. Ensure NMap is installed on the device
 2. Download the latest release from Github - Unzip into a safe location on your computer
 3. Ensure A/V does not block this application as it's not signed, or run the source code.
-4. Run Application from \dist\Bulk Port Scanner VERSION\Bulk Port Scanner.exe
+4. Run Application from \Bulk Port Scanner VERSION\Bulk Port Scanner.exe
 5. Select your scan method
 
 ![image](https://github.com/user-attachments/assets/185ffd04-b110-4673-a6a9-303c4f928ca7)
